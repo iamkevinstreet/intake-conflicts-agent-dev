@@ -46,7 +46,7 @@ jobs:
           NUMBER: ${{ github.event.pull_request.number }}
         run: git fetch --quiet --no-tags origin "refs/pull/${NUMBER}/head"
 
-      - uses: iamkevinstreet/utils/dco@e952d0f4140e05a131fabb2583c5ce272373012f  # v0.8.3
+      - uses: iamkevinstreet/utils/dco@2377aec758c7995a8affabbd64575d6265d4dba8  # v0.8.5
         with:
           range: >-
             ${{ github.event.pull_request.base.sha }}..${{ github.event.pull_request.head.sha }}

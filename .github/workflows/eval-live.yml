@@ -71,7 +71,7 @@ jobs:
       SPANS_CONTENT: ${{ inputs.trace_content }}
       SPANS_PUBLIC: ${{ inputs.public_traces }}
     steps:
-      - uses: iamkevinstreet/utils/hours@e952d0f4140e05a131fabb2583c5ce272373012f  # v0.8.3
+      - uses: iamkevinstreet/utils/hours@2377aec758c7995a8affabbd64575d6265d4dba8  # v0.8.5
         with:
           minutes: 60
 

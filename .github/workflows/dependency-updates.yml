@@ -61,7 +61,7 @@ jobs:
       pr: ${{ steps.apply.outputs.pr }}
       sha: ${{ steps.apply.outputs.sha }}
     steps:
-      - uses: iamkevinstreet/utils/hours@e952d0f4140e05a131fabb2583c5ce272373012f  # v0.8.3
+      - uses: iamkevinstreet/utils/hours@2377aec758c7995a8affabbd64575d6265d4dba8  # v0.8.5
         with:
           minutes: 45  # the whole run: this job, the checks, then landing
 
@@ -146,7 +146,7 @@ jobs:
       contents: write
       pull-requests: write
     steps:
-      - uses: iamkevinstreet/utils/hours@e952d0f4140e05a131fabb2583c5ce272373012f  # v0.8.3
+      - uses: iamkevinstreet/utils/hours@2377aec758c7995a8affabbd64575d6265d4dba8  # v0.8.5
         with:
           minutes: 5
 
@@ -189,7 +189,7 @@ jobs:
       issues: write
       pull-requests: write
     steps:
-      - uses: iamkevinstreet/utils/hours@e952d0f4140e05a131fabb2583c5ce272373012f  # v0.8.3
+      - uses: iamkevinstreet/utils/hours@2377aec758c7995a8affabbd64575d6265d4dba8  # v0.8.5
         with:
           minutes: 5
       - name: Label the pull request for a person

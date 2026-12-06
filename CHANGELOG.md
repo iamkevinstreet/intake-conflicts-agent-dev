@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- **The toolkit, v0.6.1 to v0.8.5.** Every `kds-*` package moves to utils v0.8.5, and the three
+  checks the workflows take from it (hours, licences, sign-offs) move with them, so the project
+  pins one commit of the toolkit. Nothing in this project's code changes for it, and no other
+  locked package moves. The code standard now also checks the workflows for the hours rule.
 - **What "made up" covers.** `data/README.md` says how the firm's names are written and that one
   can match a real person's or company's by chance, where it said none belongs to anyone real. The
   README's opening no longer names who the project is for.
