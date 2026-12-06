@@ -5,8 +5,8 @@
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 
 An agent that reads a new-matter intake email, runs the conflicts searches with read-only tools, and
-drafts the matter for an approver. It cannot open the matter. For firms that want an agent at intake
-without giving it the power to act.
+drafts the matter for an approver. It cannot open the matter: the point is an agent at intake that
+has no power to act.
 
 Case study: <https://kevindstreet.com/projects/intake-conflicts-check-agent/>
 

@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- **What "made up" covers.** `data/README.md` says how the firm's names are written and that one
+  can match a real person's or company's by chance, where it said none belongs to anyone real. The
+  README's opening no longer names who the project is for.
 - **Permitted hours.** Every workflow job starts with the toolkit's hours check (utils v0.8.3) and
   has a timeout, so nothing starts when it could still be running on a weekday between 7:00 AM and
   5:00 PM in Chicago. Dependabot's weekly updates open on Saturday at 6:00 AM, Chicago time.

@@ -1,6 +1,8 @@
 # data
 
-Everything here is made up. No name, matter or email belongs to a real person or company.
+Everything here is made up: the names are written by hand or by a seeded generator from short word
+lists, and no record is drawn from a real firm, person or company. A name built that way can match
+a real one by chance, and any such match is a coincidence.
 
 | Path | What it holds | Committed |
 | --- | --- | --- |
