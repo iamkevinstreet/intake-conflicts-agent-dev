@@ -2,6 +2,20 @@
 
 ## Unreleased
 
+- **Permitted hours.** Every workflow job starts with the toolkit's hours check (utils v0.8.3) and
+  has a timeout, so nothing starts when it could still be running on a weekday between 7:00 AM and
+  5:00 PM in Chicago. Dependabot's weekly updates open on Saturday at 6:00 AM, Chicago time.
+  CodeQL's scan and the sign-off check are left out, as a security control and a check that builds
+  nothing.
+- **Dependency licences.** A new CI job, `licences`, installs every dependency group and lists the
+  licence each dependency declares, direct and transitive, failing on one outside the allowed list
+  that no person has reviewed. `config/licences.toml` records what was reviewed and what waits, when
+  anything is. Nothing here needed a review.
+- **Sign-offs.** A pull request from another person needs each commit signed off under the Developer
+  Certificate of Origin, version 1.1, now in `DCO`. The `dco` workflow checks it, and the README
+  says what a sign-off is and what it is not.
+- **filelock, 4.2.4 to 4.3.2,** past 17 advisories published against it since the last run of the
+  audit, all mended by 4.3.0. Nothing else in the lockfile moves, and the audit passes again.
 - **Two locked packages in the frontend, past new advisories.** minimatch 11.0.4 to 11.0.9
   (GHSA-cf2h-pxjq-68xw, GHSA-c859-jr93-m5j4 and GHSA-hqmv-qgp3-jx75), which takes its own helper,
   @isaacs/nonrecursive-glob-match, from 1.0.3 to 1.1.0, and cross-spawn 7.0.6 to 7.1.2
